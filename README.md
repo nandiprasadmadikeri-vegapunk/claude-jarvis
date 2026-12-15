@@ -1,12 +1,14 @@
-# Jarvis
+# Claude Jarvis
 
-[![License: GPL-3.0](https://img.shields.io/github/license/nandiprasadmadikeri-vegapunk/open-jarvis)](LICENSE) [![Version](https://img.shields.io/github/v/release/nandiprasadmadikeri-vegapunk/open-jarvis?sort=semver&label=version)](https://github.com/nandiprasadmadikeri-vegapunk/open-jarvis/releases/latest)
+[![License: GPL-3.0](https://img.shields.io/github/license/nandiprasadmadikeri-vegapunk/claude-jarvis)](LICENSE) [![Version](https://img.shields.io/github/v/release/nandiprasadmadikeri-vegapunk/claude-jarvis?sort=semver&label=version)](https://github.com/nandiprasadmadikeri-vegapunk/claude-jarvis/releases/latest)
 
 Jarvis is a hackable voice layer for Claude Code, built for developers. It hears you, sends what you said to
 your local Claude Code session as a prompt, and speaks the first line of the reply. Claude Code is the only model
 that answers; Jarvis adds ears, a mouth, a HUD, local memory, a read-only vault viewer and a guard for
 irreversible actions. It is a developer tool, not a consumer product, and it is built and tested on Fedora Linux
 only.
+
+This is an unofficial community project. It is not affiliated with or endorsed by Anthropic.
 
 ![Jarvis HUD](assets/hud.png)
 
@@ -21,8 +23,8 @@ and run Python tests.
 ## Quick start for developers
 
 ```sh
-git clone git@github.com:nandiprasadmadikeri-vegapunk/open-jarvis.git
-cd open-jarvis
+git clone https://github.com/nandiprasadmadikeri-vegapunk/claude-jarvis.git
+cd claude-jarvis
 ./install.sh on      # checks tools, syncs .venv from uv.lock, registers the mod, links the jarvis CLI
 jarvis doctor        # dependencies, key presence, microphone, spoken round trip
 ```
@@ -273,7 +275,7 @@ website builder (`jarvis website template|validate|build|preview`) are described
 
 ## Licence
 
-Open Jarvis is licensed under GPL-3.0. See [LICENSE](LICENSE).
+Claude Jarvis is licensed under GPL-3.0. See [LICENSE](LICENSE).
 
 ## Third-party licences
 
